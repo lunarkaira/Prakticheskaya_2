@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Каталог компьютерной техники">
+    <title>TechStore — каталог техники</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">Tech<span>Store</span></a>
+
+            <nav class="navigation" aria-label="Основная навигация">
+                <a href="#catalog">Каталог</a>
+                <a href="#about">О магазине</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+
+            <a href="#catalog" class="header__button">Выбрать товар</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <p class="hero__subtitle">Технологии для каждого</p>
+                <h1>Компьютерная техника<br>для работы и отдыха</h1>
+                <p class="hero__description">
+                    Выбирайте современные устройства для учёбы,
+                    работы, творчества и развлечений.
+                </p>
+                <a href="#catalog" class="button">Перейти в каталог</a>
+            </div>
+        </section>
+
+        <section class="catalog container" id="catalog">
+            <div class="section-heading">
+                <div>
+                    <p class="section-heading__subtitle">Наш ассортимент</p>
+                    <h2>Каталог товаров</h2>
+                </div>
+                <span class="catalog__count">12 товаров</span>
+            </div>
+
+            <div class="catalog-layout">
+
+                <aside class="filters">
+                    <h3>Фильтры</h3>
+
+                    <div class="filters__group">
+                        <h4>Категория</h4>
+                        <label><input type="checkbox" checked> Все товары</label>
+                        <label><input type="checkbox"> Ноутбуки</label>
+                        <label><input type="checkbox"> Компьютеры</label>
+                        <label><input type="checkbox"> Мониторы</label>
+                        <label><input type="checkbox"> Периферия</label>
+                    </div>
+
+                    <div class="filters__group">
+                        <h4>Цена</h4>
+                        <label for="price">Максимальная цена:</label>
+                        <input type="range" id="price" min="100" max="3000" value="3000">
+                        <p>До 3000 €</p>
+                    </div>
+
+                    <button class="filters__reset" type="reset">
+                        Сбросить фильтры
+                    </button>
+                </aside>
+
+                <div class="products">
+                    <div class="products__toolbar">
+                        <span>Популярные товары</span>
+                        <select aria-label="Сортировка товаров">
+                            <option>По популярности</option>
+                            <option>Сначала дешевле</option>
+                            <option>Сначала дороже</option>
+                        </select>
+                    </div>
+
+                    <div class="products__grid" id="product-list">
+                        <!-- Карточки товаров будут добавлены здесь -->
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container about__inner">
+                <div>
+                    <p class="section-heading__subtitle">Почему TechStore?</p>
+                    <h2>Техника, которой можно доверять</h2>
+                </div>
+
+                <p>
+                    Мы собрали каталог компьютерной техники,
+                    чтобы помочь подобрать устройства для любых задач.
+                    Изучайте характеристики и выбирайте подходящие товары.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer__inner">
+            <a href="#" class="logo">Tech<span>Store</span></a>
+            <p>© 2026 TechStore. Учебный проект.</p>
+            <a href="mailto:info@techstore.example">
+                info@techstore.example
+            </a>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

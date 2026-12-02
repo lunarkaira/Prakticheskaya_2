@@ -1,0 +1,22 @@
+[33mea1871d[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m Add catalog page and product data
+ .gitignore            |   3 [32m+[m
+ README.md             |  94 [32m+++++++++++[m
+ css/styles.css        | 346 [32m++++++++++++++++++++++++++++++++++++++[m
+ css/styles.css.map    |   1 [32m+[m
+ data/catalog.csv      |  13 [32m++[m
+ images/product-01.svg |   9 [32m+[m
+ images/product-02.svg |   9 [32m+[m
+ images/product-03.svg |   9 [32m+[m
+ index.html            | 120 [32m++++++++++++++[m
+ js/app.js             |  74 [32m+++++++++[m
+ package-lock.json     | 447 [32m++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ package.json          |  12 [32m++[m
+ scss/_base.scss       |  50 [32m++++++[m
+ scss/_components.scss | 154 [32m+++++++++++++++++[m
+ scss/_functions.scss  |   5 [32m+[m
+ scss/_layout.scss     | 181 [32m++++++++++++++++++++[m
+ scss/_mixins.scss     |  13 [32m++[m
+ scss/_variables.scss  |  20 [32m+++[m
+ scss/styles.scss      |   6 [32m+[m
+ theme.json            |  26 [32m+++[m
+ 20 files changed, 1592 insertions(+)

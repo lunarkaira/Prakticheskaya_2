@@ -1,0 +1,26 @@
+{
+    "colors": {
+        "primary": "#635BDB",
+        "primaryDark": "#4941B5",
+        "background": "#F5F6FA",
+        "surface": "#FFFFFF",
+        "text": "#25263A",
+        "muted": "#77798C",
+        "border": "#E5E6EE",
+        "accent": "#E9E7FF"
+    },
+    "radius": {
+        "small": "8px",
+        "medium": "14px",
+        "large": "22px"
+    },
+    "spacing": {
+        "small": "8px",
+        "medium": "16px",
+        "large": "24px",
+        "section": "64px"
+    },
+    "container": {
+        "width": "1200px"
+    }
+}

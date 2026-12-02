@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280">
+    <rect width="400" height="280" rx="20" fill="#FFF0E5"/>
+    <rect x="85" y="45" width="230" height="145" rx="10" fill="#25263A"/>
+    <rect x="95" y="55" width="210" height="125" rx="5" fill="#F2A36F"/>
+    <circle cx="200" cy="117" r="32" fill="#FFFFFF" opacity="0.85"/>
+    <path d="M65 205 H335" stroke="#77798C" stroke-width="12" stroke-linecap="round"/>
+    <path d="M170 190 V205 M230 190 V205" stroke="#25263A" stroke-width="8"/>
+    <text x="200" y="260" text-anchor="middle" font-size="15" fill="#C46C3D">TECHSTORE</text>
+</svg>
